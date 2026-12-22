@@ -50,7 +50,6 @@ export class NavbarComponent implements OnInit, OnDestroy {
   }
 
   initmethod() {
-    debugger;
     if (isPlatformBrowser(this.platformId)) {
       if (window.innerWidth < 900) {
         this.screen = "mobile";
@@ -73,7 +72,6 @@ export class NavbarComponent implements OnInit, OnDestroy {
     this.isCollapse = !this.isCollapse;
   }
   onClink(id){
-    console.log(id);
     let X
     let x = this.storeData.find(res=>res.id===id);
     // this.router.navigate(["/courses/id"],{queryParams:x})
@@ -94,7 +92,6 @@ export class NavbarComponent implements OnInit, OnDestroy {
   }
   navigate(val){
     let id = val;
-    console.log(id);
     this.router.navigate(['./courses', id])
     // ,{
     //   queryParams:{id:JSON.stringify(id)}

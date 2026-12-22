@@ -14,7 +14,6 @@ export class CoursesComponent implements OnInit {
   coList;
   constructor(private _courseService:CoursesService,private router: Router,private activatedRoute:ActivatedRoute) { 
     this.sub = this.activatedRoute.params.subscribe(params => {
-      console.log(params);
      const cId = params['id'];
       this.getCoursesDataById(cId);
     });
@@ -46,7 +45,6 @@ export class CoursesComponent implements OnInit {
   public getCoursesDataById(cId: string) {
     this._courseService.getCoursesDataById(cId).subscribe(response => {
       this.coList = response;
-      console.log(this.coList);
       });
     }
   // ngAfterContentInit(){

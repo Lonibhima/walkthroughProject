@@ -1,27 +1,33 @@
-# Teqstories
+# Teqstories Website
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 8.3.20.
+A responsive website for a technology training provider, built with Angular 8 in 2020.
 
-## Development server
+## Features
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The app will automatically reload if you change any of the source files.
+- Home page with popular courses, testimonials and an enquiry form
+- Course menu built from a JSON file
+- Course pages that load their details from a REST API by route ID
+- Separate navigation for mobile and desktop screens
 
-## Code scaffolding
+## Built with
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+- Angular 8, TypeScript and RxJS
+- Angular Material and Flex Layout
+- Bootstrap 4
 
-## Build
+## Run it locally
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory. Use the `--prod` flag for a production build.
+Angular 8 needs an older Node.js release. Use version 12.
 
-## Running unit tests
+```sh
+npm install
+npm start
+```
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+Then open `http://localhost:4200`.
 
-## Running end-to-end tests
+The course pages and the enquiry form depend on the original back-end services, which are not part of this repository.
 
-Run `ng e2e` to execute the end-to-end tests via [Protractor](http://www.protractortest.org/).
+## Status
 
-## Further help
-
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI README](https://github.com/angular/angular-cli/blob/master/README.md).
+This is an older project that is no longer in active development. Its dependencies date from 2020, so update them before using the code in production.
